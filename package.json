@@ -1,0 +1,35 @@
+{
+  "name": "com.physform.building-modeler",
+  "version": "1.0.0",
+  "displayName": "PhysForm Building Modeler",
+  "description": "Interactive building design tool with physics-labeled geometry for simulation workflows. Supports wall drawing, floor/ceiling placement, door/window openings, and comprehensive material physics properties (ASHRAE/ITU-R compliant).",
+  "unity": "2021.3",
+  "unityRelease": "0f1",
+  "documentationUrl": "https://github.com/physform/building-modeler",
+  "changelogUrl": "https://github.com/physform/building-modeler/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/physform/building-modeler/blob/main/LICENSE",
+  "keywords": [
+    "building",
+    "modeler",
+    "physics",
+    "simulation",
+    "architecture",
+    "RF",
+    "thermal",
+    "acoustic"
+  ],
+  "author": {
+    "name": "PhysForm",
+    "email": "support@physform.io",
+    "url": "https://physform.io"
+  },
+  "type": "tool",
+  "dependencies": {},
+  "samples": [
+    {
+      "displayName": "Sample Building",
+      "description": "A sample building project demonstrating PhysForm features",
+      "path": "Samples~/SampleBuilding"
+    }
+  ]
+}
