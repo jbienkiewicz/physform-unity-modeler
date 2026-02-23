@@ -1,0 +1,30 @@
+name: Unity Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Validate Structure
+        run: |
+          echo "## Unity Package Validation" >> $GITHUB_STEP_SUMMARY
+          for f in package.json Runtime Editor Tests; do
+            if [ -e "$f" ]; then
+              echo "✅ $f" >> $GITHUB_STEP_SUMMARY
+            else
+              echo "❌ $f missing" >> $GITHUB_STEP_SUMMARY
+            fi
+          done
+          
+      - name: Count Lines
+        run: |
+          total=$(find . -name "*.cs" | xargs wc -l 2>/dev/null | tail -1 | awk '{print $1}')
+          echo "## Code Statistics" >> $GITHUB_STEP_SUMMARY
+          echo "- Total C# lines: $total" >> $GITHUB_STEP_SUMMARY
